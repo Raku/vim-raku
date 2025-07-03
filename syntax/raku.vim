@@ -128,6 +128,13 @@ let s:types = [
  \ "Comparator OrderingPair IO KitchenSink Role",
  \ "Int Rat Buf UInt Abstraction Numeric Real",
  \ "Nil Mu SeekFromBeginning SeekFromEnd SeekFromCurrent",
+ \ "Allomorph Attribute Baggy BagHash Channel ComplexStr",
+ \ "Dateish Date DateTime Duration Encoding Enumeration",
+ \ "Endian NativeEndian LittleEndian BigEndian FatRat",
+ \ "Format Formatter Instant IntStr Iterable Iterator",
+ \ "MixHash Mix Mixy NumStr Parameter Proc Promise",
+ \ "QuantHash Rational RatStr Sequence SetHash Setty",
+ \ "Slip Stringy Supplier Supply Tap Variable",
 \ ]
 
 " We explicitly enumerate the alphanumeric infix operators allowed after [RSXZ]
